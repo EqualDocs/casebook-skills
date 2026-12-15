@@ -1,0 +1,3 @@
+[mcp_servers.casebook]
+url = "https://casebook.firm.example/mcp"
+bearer_token_env_var = "CASEBOOK_AGENT_TOKEN"

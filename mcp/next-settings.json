@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "casebook": {
+      "enabled": true,
+      "transport": {
+        "type": "http",
+        "url": "https://casebook.firm.example/mcp",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer ${CASEBOOK_AGENT_TOKEN}",
+            "sensitive": false
+          }
+        ]
+      }
+    }
+  }
+}

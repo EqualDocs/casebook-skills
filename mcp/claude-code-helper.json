@@ -1,0 +1,5 @@
+{
+  "type": "http",
+  "url": "https://casebook.firm.example/mcp",
+  "headersHelper": "/absolute/path/to/casebook/next/mcp/casebook-headers.sh"
+}

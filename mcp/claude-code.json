@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "casebook": {
+      "type": "http",
+      "url": "https://casebook.firm.example/mcp",
+      "headers": { "Authorization": "Bearer ${CASEBOOK_AGENT_TOKEN}" }
+    }
+  }
+}
